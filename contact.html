@@ -1,149 +1,131 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-theme="dark">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Contact | Nguyễn Đình Khánh Ngân</title>
-  <meta name="description" content="Contact and social links of Nguyễn Đình Khánh Ngân">
-  <link rel="icon" type="image/x-icon" href="./cat-icon.jpg">
+  <meta name="description" content="Contact Nguyễn Đình Khánh Ngân — email, academic profiles, and social links.">
+  <link rel="icon" type="image/jpeg" href="./assets/images/cat-icon.jpg">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-  <link rel="stylesheet" href="contact.css">
+  <link rel="stylesheet" href="./assets/css/style.css">
+  <link rel="stylesheet" href="./assets/css/contact.css">
 </head>
 <body>
-  <header>
-    <div class="container header-container">
-      <h1><a href="index.html" class="logo">Khánh Ngân</a></h1>
-      <button class="mobile-menu-btn" id="menuToggle">
-        <i class="fas fa-bars"></i>
-      </button>
-      <nav>
-        <ul id="navMenu">
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand" aria-label="Khánh Ngân home">
+        <span class="brand-mark"><span>KN</span></span>
+        <span>Khánh Ngân</span>
+      </a>
+      <nav aria-label="Primary navigation">
+        <ul class="nav-menu" id="navMenu">
           <li><a href="index.html">Home</a></li>
-          <li><a href="about.html">About Me</a></li>
+          <li><a href="about.html">About</a></li>
           <li><a href="portfolio.html">Portfolio</a></li>
           <li><a href="contact.html" class="active">Contact</a></li>
-          <li><a href="frame.html">Frame Demo</a></li>
         </ul>
       </nav>
+      <div class="header-actions">
+        <button class="theme-toggle" type="button" data-theme-toggle aria-label="Switch to light mode" aria-pressed="true">
+          <i class="fas fa-sun"></i>
+          <span class="theme-toggle-text">Light</span>
+        </button>
+        <button class="menu-toggle" type="button" id="menuToggle" aria-label="Open menu" aria-expanded="false" aria-controls="navMenu">
+          <i class="fas fa-bars"></i>
+        </button>
+      </div>
     </div>
   </header>
 
+  <section class="hero" style="padding-bottom:72px;">
+    <div class="hero-frame" aria-hidden="true"></div>
+    <div class="container hero-inner">
+      <p class="eyebrow">Contact</p>
+      <h2>Let Us <em>Connect</em></h2>
+      <p class="hero-lead">For research collaboration, opportunities, or a conversation about AI and software — I would be glad to hear from you.</p>
+    </div>
+  </section>
+
   <main>
-    <section class="contact-hero">
-      <div class="container">
-        <h2>Let&rsquo;s Connect</h2>
-        <p>
-          You can reach me quickly through the platforms below.  
-          Feel free to say hi, discuss a project, or connect professionally.
-        </p>
+    <div class="container">
+      <div class="contact-grid">
+        <a class="contact-card" href="mailto:khanhngan1491@gmail.com">
+          <div class="contact-icon"><i class="fas fa-envelope"></i></div>
+          <h3>Email</h3>
+          <p>The most direct way to reach me for opportunities or collaboration.</p>
+          <span class="contact-meta">khanhngan1491@gmail.com</span>
+        </a>
+
+        <a class="contact-card" href="https://scholar.google.com/citations?user=MrlnSkwAAAAJ&amp;hl=vi" target="_blank" rel="noopener">
+          <div class="contact-icon"><i class="fas fa-graduation-cap"></i></div>
+          <h3>Google Scholar</h3>
+          <p>Academic profile, publications, and research activity.</p>
+          <span class="contact-meta">Scholar Profile</span>
+        </a>
+
+        <a class="contact-card" href="https://orcid.org/0009-0005-4912-042X" target="_blank" rel="noopener">
+          <div class="contact-icon"><i class="fab fa-orcid"></i></div>
+          <h3>ORCID</h3>
+          <p>Persistent researcher identifier and publication record.</p>
+          <span class="contact-meta">0009-0005-4912-042X</span>
+        </a>
+
+        <a class="contact-card" href="https://github.com/FanchonSora" target="_blank" rel="noopener">
+          <div class="contact-icon"><i class="fab fa-github"></i></div>
+          <h3>GitHub</h3>
+          <p>Code repositories, experiments, and project source.</p>
+          <span class="contact-meta">github.com/FanchonSora</span>
+        </a>
+
+        <a class="contact-card" href="https://www.linkedin.com/in/fanchonsora/" target="_blank" rel="noopener">
+          <div class="contact-icon"><i class="fab fa-linkedin-in"></i></div>
+          <h3>LinkedIn</h3>
+          <p>Professional profile, experience, and networking.</p>
+          <span class="contact-meta">linkedin.com/in/fanchonsora</span>
+        </a>
+
+        <a class="contact-card" href="https://devpost.com/FanchonSora" target="_blank" rel="noopener">
+          <div class="contact-icon"><i class="fas fa-code-branch"></i></div>
+          <h3>Devpost</h3>
+          <p>Hackathon projects and competition submissions.</p>
+          <span class="contact-meta">devpost.com/FanchonSora</span>
+        </a>
       </div>
-    </section>
-
-    <section class="contact-links">
-      <div class="container">
-        <div class="contact-grid">
-          <a class="contact-card" href="mailto:khanhngan1491@gmail.com">
-            <div class="icon-wrapper email">
-              <i class="fas fa-envelope"></i>
-            </div>
-            <h3>Email</h3>
-            <p>Send me an email and I&rsquo;ll get back to you soon.</p>
-            <span class="contact-meta">khanhngan1491@gmail.com</span>
-          </a>
-
-          <a class="contact-card" href="https://github.com/FanchonSora" target="_blank" rel="noopener">
-            <div class="icon-wrapper github">
-              <i class="fab fa-github"></i>
-            </div>
-            <h3>GitHub</h3>
-            <p>Explore my open-source projects and experiment repositories.</p>
-            <span class="contact-meta">github.com/FanchonSora</span>
-          </a>
-
-          <a class="contact-card" href="https://www.linkedin.com/in/fanchonsora/" target="_blank" rel="noopener">
-            <div class="icon-wrapper linkedin">
-              <i class="fab fa-linkedin-in"></i>
-            </div>
-            <h3>LinkedIn</h3>
-            <p>Connect for professional opportunities, networking, and collaboration.</p>
-            <span class="contact-meta">linkedin.com/in/fanchonsora</span>
-          </a>
-
-          <a class="contact-card" href="https://devpost.com/FanchonSora" target="_blank" rel="noopener">
-            <div class="icon-wrapper devpost">
-              <i class="fas fa-code-branch"></i>
-            </div>
-            <h3>Devpost</h3>
-            <p>See my hackathon projects and experiment ideas.</p>
-            <span class="contact-meta">devpost.com/FanchonSora</span>
-          </a>
-
-          <a class="contact-card" href="https://fanchonsora.github.io" target="_blank" rel="noopener">
-            <div class="icon-wrapper website">
-              <i class="fas fa-globe"></i>
-            </div>
-            <h3>Personal Website</h3>
-            <p>View my main portfolio and latest updates.</p>
-            <span class="contact-meta">fanchonsora.github.io</span>
-          </a>
-
-          <a class="contact-card" href="https://www.instagram.com/fanchon_sora/" target="_blank" rel="noopener">
-            <div class="icon-wrapper instagram">
-              <i class="fab fa-instagram"></i>
-            </div>
-            <h3>Instagram</h3>
-            <p>Follow me on Instagram for personal updates and random thoughts.</p>
-            <span class="contact-meta">instagram.com/fanchon_sora</span>
-          </a>
-        </div>
-      </div>
-    </section>
+    </div>
   </main>
 
-  <footer>
+  <footer class="site-footer">
     <div class="container">
-      <div class="footer-content">
-        <div class="footer-section">
-          <h3>About</h3>
-          <p>Machine Learning &amp; Software Engineer who enjoys building practical systems, visual tools and playful experiments.</p>
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="brand"><span class="brand-mark"><span>KN</span></span><span>Khánh Ngân</span></a>
+          <p>Fresh Graduate in Computer Science, building at the intersection of AI, computer vision, and software engineering.</p>
         </div>
-        <div class="footer-section">
-          <h3>Connect</h3>
+        <div>
+          <p class="footer-title">Navigate</p>
+          <div class="footer-links">
+            <a href="about.html">About</a>
+            <a href="portfolio.html">Portfolio</a>
+            <a href="contact.html">Contact</a>
+          </div>
+        </div>
+        <div>
+          <p class="footer-title">Connect</p>
           <div class="social-links">
-            <a href="https://github.com/FanchonSora" target="_blank" rel="noopener"><i class="fab fa-github"></i></a>
-            <a href="https://www.linkedin.com/in/fanchonsora/" target="_blank" rel="noopener"><i class="fab fa-linkedin"></i></a>
-            <a href="mailto:khanhngan1491@gmail.com"><i class="fas fa-envelope"></i></a>
+            <a href="https://github.com/FanchonSora" target="_blank" rel="noopener" aria-label="GitHub"><i class="fab fa-github"></i></a>
+            <a href="https://www.linkedin.com/in/fanchonsora/" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+            <a href="https://scholar.google.com/citations?user=MrlnSkwAAAAJ&amp;hl=vi" target="_blank" rel="noopener" aria-label="Google Scholar"><i class="fas fa-graduation-cap"></i></a>
+            <a href="https://orcid.org/0009-0005-4912-042X" target="_blank" rel="noopener" aria-label="ORCID"><i class="fab fa-orcid"></i></a>
           </div>
         </div>
       </div>
-      <div class="copyright">
-        <p>&copy; 2025 Nguyễn Đình Khánh Ngân. All rights reserved.</p>
+      <div class="footer-bottom">
+        <p>&copy; <span data-current-year>2026</span> Nguyễn Đình Khánh Ngân. All rights reserved.</p>
+        <p>Crafted with care.</p>
       </div>
     </div>
   </footer>
 
-  <script>
-    // Mobile menu toggle
-    const menuToggle = document.getElementById('menuToggle');
-    const navMenu = document.getElementById('navMenu');
-
-    menuToggle.addEventListener('click', () => {
-      navMenu.classList.toggle('active');
-      menuToggle.innerHTML = navMenu.classList.contains('active')
-        ? '<i class="fas fa-times"></i>'
-        : '<i class="fas fa-bars"></i>';
-    });
-
-    // Close menu when clicking on a nav link (mobile)
-    const navLinks = document.querySelectorAll('nav ul li a');
-    navLinks.forEach(link => {
-      link.addEventListener('click', () => {
-        if (window.innerWidth <= 768) {
-          navMenu.classList.remove('active');
-          menuToggle.innerHTML = '<i class="fas fa-bars"></i>';
-        }
-      });
-    });
-  </script>
+  <script src="./assets/js/main.js"></script>
 </body>
 </html>

@@ -1,217 +1,189 @@
 <!DOCTYPE html>
-<html lang="en">
-
+<html lang="en" data-theme="dark">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Nguyễn Đình Khánh Ngân - Personal Portfolio</title>
-  <meta name="description"
-    content="Welcome to my personal portfolio website - showcasing my projects and skills in web development">
-  <meta name="keywords" content="Portfolio, Developer, Projects, Web Development, Khánh Ngân">
-  <link rel="icon" type="image/x-icon" href="./cat-icon.jpg">
+  <title>Nguyễn Đình Khánh Ngân | Fresh Graduate &amp; AI Engineer</title>
+  <meta name="description" content="Personal website of Nguyễn Đình Khánh Ngân — Fresh Graduate in Computer Science, focused on AI, Computer Vision, and software engineering.">
+  <link rel="icon" type="image/jpeg" href="./assets/images/cat-icon.jpg">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/fontawesome.min.css">
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/brands.min.css">
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/solid.min.css">
-  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="./assets/css/style.css">
 </head>
-
 <body>
-  <header>
-    <div class="container header-container">
-      <h1>
-        <a href="index.html" class="logo">Khánh Ngân</a>
-      </h1>
-      <button class="mobile-menu-btn" id="menuToggle">
-        <i class="fas fa-bars"></i>
-      </button>
-      <nav>
-        <ul id="navMenu">
-          <li><a href="index.html">Home</a></li>
-          <li><a href="about.html">About Me</a></li>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand" aria-label="Khánh Ngân home">
+        <span class="brand-mark"><span>KN</span></span>
+        <span>Khánh Ngân</span>
+      </a>
+      <nav aria-label="Primary navigation">
+        <ul class="nav-menu" id="navMenu">
+          <li><a href="index.html" class="active">Home</a></li>
+          <li><a href="about.html">About</a></li>
           <li><a href="portfolio.html">Portfolio</a></li>
           <li><a href="contact.html">Contact</a></li>
-          <li><a href="frame.html">Frame Demo</a></li>
         </ul>
       </nav>
+      <div class="header-actions">
+        <button class="theme-toggle" type="button" data-theme-toggle aria-label="Switch to light mode" aria-pressed="true">
+          <i class="fas fa-sun"></i>
+          <span class="theme-toggle-text">Light</span>
+        </button>
+        <button class="menu-toggle" type="button" id="menuToggle" aria-label="Open menu" aria-expanded="false" aria-controls="navMenu">
+          <i class="fas fa-bars"></i>
+        </button>
+      </div>
     </div>
   </header>
 
   <section class="hero">
-    <div class="container">
-      <h2>Welcome to My Creative Space</h2>
-      <p>I'm a passionate developer focused on creating beautiful and functional web experiences that make a difference.
+    <div class="hero-frame" aria-hidden="true"></div>
+    <div class="container hero-inner">
+      <p class="eyebrow">Fresh Graduate · AI &amp; Computer Vision</p>
+      <h1>Nguyễn Đình<br><em>Khánh Ngân</em></h1>
+      <p class="hero-lead">
+        I build intelligent visual systems and thoughtful software — where research, engineering,
+        and craft meet. Recently graduated with a Bachelor of Computer Science from International University – VNU HCMC.
       </p>
-      <div class="hero-buttons">
-        <a href="portfolio.html" class="view-details">View My Work <i class="fas fa-arrow-right"></i></a>
-        <a href="contact.html" class="contact-me">Get In Touch</a>
+      <div class="hero-actions">
+        <a href="portfolio.html" class="btn btn-primary">View Portfolio <i class="fas fa-arrow-right"></i></a>
+        <a href="contact.html" class="btn btn-ghost">Get In Touch</a>
       </div>
+      <div class="ornament" aria-hidden="true">✦</div>
     </div>
   </section>
 
   <main>
     <div class="container">
-      <div class="section-title">
-        <h2>About Me</h2>
-        <p>A brief introduction to who I am and what I do</p>
-      </div>
+      <section class="section" style="padding-top:0;">
+        <div class="grid-2">
+          <div class="panel">
+            <p class="mini-title">Profile</p>
+            <h2 class="panel-title">A mind for research, a hand for building.</h2>
+            <p>
+              I am a Fresh Graduate in Computer Science with a focus on Artificial Intelligence, Computer Vision, and Digital Image Processing.
+              My work spans from model experimentation in PyTorch and OpenCV to full-stack applications that bring intelligent systems into real products.
+            </p>
+            <p>
+              I care about clean engineering, clear reasoning, and making technical work useful beyond the lab.
+            </p>
+            <div class="stat-row">
+              <div class="stat">
+                <span class="stat-label">Degree</span>
+                <span class="stat-value">B.Sc. Computer Science</span>
+              </div>
+              <div class="stat">
+                <span class="stat-label">Graduated</span>
+                <span class="stat-value">29 Nov 2026</span>
+              </div>
+              <div class="stat">
+                <span class="stat-label">GPA</span>
+                <span class="stat-value">83/100 (3.35/4.0)</span>
+              </div>
+            </div>
+          </div>
 
-      <div class="project-card">
-        <div class="project-info">
-          <h3>Introduction</h3>
-          <p>
-            Currently, I focus on research and development in Artificial Intelligence, particularly in
-            Computer Vision, Graphics, and Digital Image Processing. My work involves building and
-            experimenting with models for image analysis, visual recognition, and real-time processing
-            using frameworks such as PyTorch, OpenCV, and modern deep learning techniques.
-          </p>
-
-          <p>
-            In addition to AI research, I also have experience in web development, where I build full-stack
-            applications and APIs using technologies such as React, Node.js, Express, and Flask.
-            This background allows me to integrate intelligent vision systems into practical applications,
-            combining backend engineering with interactive web interfaces.
-          </p>
-
-          <p>
-            My workflow focuses on writing clean, maintainable code, designing scalable systems, and
-            applying computational methods to solve visual data problems. I am constantly exploring new
-            approaches in AI and computer vision while developing tools and applications that bridge
-            research and real-world software systems.
-          </p>
-
-          <p><strong>Key Skills:</strong></p>
-          <ul>
-            <li><strong>Languages:</strong> Python, JavaScript (ES6+), TypeScript, Java</li>
-            <li><strong>Frameworks:</strong> Flask, Django, React.js, Next.js</li>
-            <li><strong>Computer Vision & AI:</strong> PyTorch, OpenCV, Deep Learning, Image Processing</li>
-            <li><strong>Web Development:</strong> Node.js, Express.js, RESTful APIs</li>
-            <li><strong>Databases:</strong> MongoDB, PostgreSQL, MySQL</li>
-            <li><strong>DevOps & Tools:</strong> Docker, Git, CI/CD</li>
-          </ul>
+          <div class="panel" style="display:grid; gap:24px; align-content:start;">
+            <p class="mini-title">At a Glance</p>
+            <div style="display:flex; gap:24px; align-items:center; flex-wrap:wrap;">
+              <div class="profile-portrait" style="width:132px; height:132px; margin:0; flex:0 0 auto;">
+                <img src="./profile.jpg" alt="Portrait of Nguyễn Đình Khánh Ngân">
+              </div>
+              <div>
+                <h3 style="font-size:1.8rem; margin-bottom:4px;">Nguyễn Đình Khánh Ngân</h3>
+                <p style="margin:0; color:var(--text-muted);">Fresh Graduate · Ho Chi Minh City / Dong Nai, Vietnam</p>
+              </div>
+            </div>
+            <ul class="profile-details">
+              <li><i class="fas fa-envelope"></i><a href="mailto:khanhngan1491@gmail.com">khanhngan1491@gmail.com</a></li>
+              <li><i class="fab fa-orcid"></i><a href="https://orcid.org/0009-0005-4912-042X" target="_blank" rel="noopener">ORCID: 0009-0005-4912-042X</a></li>
+              <li><i class="fas fa-graduation-cap"></i><a href="https://scholar.google.com/citations?user=MrlnSkwAAAAJ&amp;hl=vi" target="_blank" rel="noopener">Google Scholar Profile</a></li>
+              <li><i class="fab fa-github"></i><a href="https://github.com/FanchonSora" target="_blank" rel="noopener">github.com/FanchonSora</a></li>
+            </ul>
+          </div>
         </div>
-      </div>
+      </section>
 
-    </div>
-
-    <div class="section-title" style="margin-top: 60px;">
-      <h2>My Skills</h2>
-      <p>Technologies and tools I work with</p>
-    </div>
-
-    <div class="skills-container">
-
-      <div class="skill-card">
-        <div class="skill-icon">
-          <i class="fab fa-python"></i>
+      <section class="section" style="padding-top:0;">
+        <div class="section-title">
+          <p class="eyebrow">Capabilities</p>
+          <h2>Areas of Practice</h2>
+          <p>The disciplines and tools I use to turn ideas into working systems.</p>
         </div>
-        <h4 class="skill-title">Python & AI Development</h4>
-        <p class="skill-description">
-          Using Python to develop machine learning pipelines, data processing tools, and
-          computer vision systems with frameworks such as PyTorch and OpenCV.
-        </p>
-      </div>
-
-      <div class="skill-card">
-        <div class="skill-icon">
-          <i class="fas fa-brain"></i>
+        <div class="grid-4">
+          <div class="panel">
+            <p class="mini-title">01</p>
+            <h3 class="panel-title" style="font-size:1.45rem;">AI &amp; Computer Vision</h3>
+            <p>Image analysis, visual recognition, and deep learning systems for understanding and processing visual data.</p>
+          </div>
+          <div class="panel">
+            <p class="mini-title">02</p>
+            <h3 class="panel-title" style="font-size:1.45rem;">ML Applied in Chemistry</h3>
+            <p>Exploring machine learning methods to support chemical data analysis, property prediction, and research workflows.</p>
+          </div>
+          <div class="panel">
+            <p class="mini-title">03</p>
+            <h3 class="panel-title" style="font-size:1.45rem;">Game Development</h3>
+            <p>Designing interactive experiences and game mechanics, combining programming, creativity, and problem-solving.</p>
+          </div>
+          <div class="panel">
+            <p class="mini-title">04</p>
+            <h3 class="panel-title" style="font-size:1.45rem;">Software Development</h3>
+            <p>Building reliable, maintainable applications with clean code, thoughtful architecture, and practical engineering.</p>
+          </div>
         </div>
-        <h4 class="skill-title">Computer Vision</h4>
-        <p class="skill-description">
-          Building models and algorithms for image analysis, visual recognition, and
-          digital image processing, including object detection and real-time vision tasks.
-        </p>
-      </div>
+      </section>
 
-      <div class="skill-card">
-        <div class="skill-icon">
-          <i class="fab fa-react"></i>
+      <section class="section" style="padding-top:0;">
+        <div class="section-title">
+          <p class="eyebrow">Research</p>
+          <h2>Publication</h2>
+          <p>Academic work and research contributions.</p>
         </div>
-        <h4 class="skill-title">Web Application Development</h4>
-        <p class="skill-description">
-          Developing full-stack web applications using React, Node.js, and Flask,
-          enabling deployment and visualization of AI-powered systems.
-        </p>
-      </div>
-
-      <div class="skill-card">
-        <div class="skill-icon">
-          <i class="fas fa-database"></i>
+        <div class="pub-card panel">
+          <p class="pub-type">Book Chapter · 2027</p>
+          <h3>Method for Improving the Accuracy of Brain Tumors Segmentation in MRI Images</h3>
+          <div class="pub-meta">
+            <p><strong>Contributors:</strong> Ngan Khanh Dinh Nguyen; Sinh Van Nguyen; Thong Dinh Nguyen</p>
+            <p><strong>DOI:</strong> <a href="https://doi.org/10.1007/978-3-032-37933-7_33" target="_blank" rel="noopener">10.1007/978-3-032-37933-7_33</a></p>
+          </div>
         </div>
-        <h4 class="skill-title">Backend & Databases</h4>
-        <p class="skill-description">
-          Designing RESTful APIs and managing databases such as MySQL, PostgreSQL,
-          and MongoDB for scalable web and AI-driven applications.
-        </p>
-      </div>
-
-    </div>
-
+      </section>
     </div>
   </main>
 
-  <footer>
+  <footer class="site-footer">
     <div class="container">
-      <div class="footer-content">
-        <div class="footer-section">
-          <h3>About</h3>
-          <p>Machine Learning &amp; Software Engineer who enjoys building practical systems, visual tools and playful experiments.</p>
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="brand"><span class="brand-mark"><span>KN</span></span><span>Khánh Ngân</span></a>
+          <p>Fresh Graduate in Computer Science, building at the intersection of AI, computer vision, and software engineering.</p>
         </div>
-        <div class="footer-section">
-          <h3>Connect</h3>
+        <div>
+          <p class="footer-title">Navigate</p>
+          <div class="footer-links">
+            <a href="about.html">About</a>
+            <a href="portfolio.html">Portfolio</a>
+            <a href="contact.html">Contact</a>
+          </div>
+        </div>
+        <div>
+          <p class="footer-title">Connect</p>
           <div class="social-links">
-            <a href="https://github.com/FanchonSora" target="_blank" rel="noopener"><i class="fab fa-github"></i></a>
-            <a href="https://www.linkedin.com/in/fanchonsora/" target="_blank" rel="noopener"><i class="fab fa-linkedin"></i></a>
-            <a href="mailto:khanhngan1491@gmail.com"><i class="fas fa-envelope"></i></a>
+            <a href="https://github.com/FanchonSora" target="_blank" rel="noopener" aria-label="GitHub"><i class="fab fa-github"></i></a>
+            <a href="https://www.linkedin.com/in/fanchonsora/" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+            <a href="https://scholar.google.com/citations?user=MrlnSkwAAAAJ&amp;hl=vi" target="_blank" rel="noopener" aria-label="Google Scholar"><i class="fas fa-graduation-cap"></i></a>
+            <a href="https://orcid.org/0009-0005-4912-042X" target="_blank" rel="noopener" aria-label="ORCID"><i class="fab fa-orcid"></i></a>
           </div>
         </div>
       </div>
-      <div class="copyright">
-        <p>&copy; 2025 Nguyễn Đình Khánh Ngân. All rights reserved.</p>
+      <div class="footer-bottom">
+        <p>&copy; <span data-current-year>2026</span> Nguyễn Đình Khánh Ngân. All rights reserved.</p>
+        <p>Crafted with care.</p>
       </div>
     </div>
   </footer>
 
-  <script>
-    // Mobile menu toggle
-    const menuToggle = document.getElementById('menuToggle');
-    const navMenu = document.getElementById('navMenu');
-
-    menuToggle.addEventListener('click', () => {
-      navMenu.classList.toggle('active');
-      menuToggle.innerHTML = navMenu.classList.contains('active')
-        ? '<i class="fas fa-times"></i>'
-        : '<i class="fas fa-bars"></i>';
-    });
-
-    // Close menu when clicking on a nav link (mobile)
-    const navLinks = document.querySelectorAll('nav ul li a');
-    navLinks.forEach(link => {
-      link.addEventListener('click', () => {
-        if (window.innerWidth <= 768) {
-          navMenu.classList.remove('active');
-          menuToggle.innerHTML = '<i class="fas fa-bars"></i>';
-        }
-      });
-    });
-
-    // Simple scroll animation
-    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
-      anchor.addEventListener('click', function (e) {
-        e.preventDefault();
-        const targetId = this.getAttribute('href');
-        if (targetId === '#') return;
-
-        const target = document.querySelector(targetId);
-        if (target) {
-          window.scrollTo({
-            top: target.offsetTop - 100,
-            behavior: 'smooth'
-          });
-        }
-      });
-    });
-  </script>
+  <script src="./assets/js/main.js"></script>
 </body>
-
 </html>

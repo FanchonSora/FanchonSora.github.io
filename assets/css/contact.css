@@ -1,0 +1,5 @@
+/* Contact page specific */
+.contact-note { max-width: 720px; margin: 0 auto; text-align: center; color: var(--text-muted); }
+.contact-card .contact-meta { font-family: var(--font-body); }
+@media (max-width: 1024px) { .contact-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 720px) { .contact-grid { grid-template-columns: 1fr; } }

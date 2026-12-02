@@ -1,560 +1,248 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-theme="dark">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Portfolio | Nguyễn Đình Khánh Ngân</title>
-  <meta name="description" content="Selected projects from GitHub and hackathons by Nguyễn Đình Khánh Ngân">
-  <meta name="keywords" content="Portfolio, Machine Learning, Web Development, Projects, Nguyễn Đình Khánh Ngân">
-  <link rel="icon" type="image/x-icon" href="./cat-icon.jpg">
+  <meta name="description" content="Selected projects by Nguyễn Đình Khánh Ngân — AI, computer vision, web development, and research work.">
+  <link rel="icon" type="image/jpeg" href="./assets/images/cat-icon.jpg">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-  <link rel="stylesheet" href="portfolio.css">
+  <link rel="stylesheet" href="./assets/css/style.css">
+  <link rel="stylesheet" href="./assets/css/portfolio.css">
 </head>
 <body>
-  <header>
-    <div class="container header-container">
-      <h1><a href="index.html" class="logo">Khánh Ngân</a></h1>
-      <button class="mobile-menu-btn" id="menuToggle">
-        <i class="fas fa-bars"></i>
-      </button>
-      <nav>
-        <ul id="navMenu">
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand" aria-label="Khánh Ngân home">
+        <span class="brand-mark"><span>KN</span></span>
+        <span>Khánh Ngân</span>
+      </a>
+      <nav aria-label="Primary navigation">
+        <ul class="nav-menu" id="navMenu">
           <li><a href="index.html">Home</a></li>
-          <li><a href="about.html">About Me</a></li>
+          <li><a href="about.html">About</a></li>
           <li><a href="portfolio.html" class="active">Portfolio</a></li>
           <li><a href="contact.html">Contact</a></li>
-          <li><a href="frame.html">Frame Demo</a></li>
         </ul>
       </nav>
+      <div class="header-actions">
+        <button class="theme-toggle" type="button" data-theme-toggle aria-label="Switch to light mode" aria-pressed="true">
+          <i class="fas fa-sun"></i>
+          <span class="theme-toggle-text">Light</span>
+        </button>
+        <button class="menu-toggle" type="button" id="menuToggle" aria-label="Open menu" aria-expanded="false" aria-controls="navMenu">
+          <i class="fas fa-bars"></i>
+        </button>
+      </div>
     </div>
   </header>
 
-  <section class="hero">
-    <div class="container">
-      <p class="hero-kicker">Selected work & experiments</p>
-      <h2>Projects from my GitHub & hackathons</h2>
-      <p class="hero-subtitle">
-        A mix of machine learning experiments, computer vision work, full‑stack web projects and game development. Later this page
-        can be powered by a database; for now it highlights some key repositories.
-      </p>
+  <section class="hero" style="padding-bottom:72px;">
+    <div class="hero-frame" aria-hidden="true"></div>
+    <div class="container hero-inner">
+      <p class="eyebrow">Portfolio</p>
+      <h2>Selected <em>Works</em></h2>
+      <p class="hero-lead">A collection of research, machine learning experiments, web applications, and course projects shaped by curiosity and craft.</p>
       <div class="hero-actions">
-        <a href="https://github.com/FanchonSora?tab=repositories" target="_blank" class="hero-cta">
-          <i class="fab fa-github"></i>
-          View all repositories
-        </a>
+        <a href="https://github.com/FanchonSora?tab=repositories" target="_blank" rel="noopener" class="btn btn-primary"><i class="fab fa-github"></i> All Repositories</a>
       </div>
     </div>
   </section>
 
   <main>
-    <section class="projects">
-      <div class="container">
-        <div class="projects-heading">
-          <h2>Highlighted GitHub Projects</h2>
-          <p>Static selection for now &mdash; later you can plug in a database to load more projects dynamically.</p>
-        </div>
+    <div class="container">
+      <div class="projects-grid">
+        <article class="project-card">
+          <div class="project-top">
+            <span class="project-type"><i class="fas fa-layer-group"></i> Research</span>
+            <span class="project-status">Thesis</span>
+          </div>
+          <h3>thesis-project</h3>
+          <p>Core thesis repository exploring deep learning approaches for image reconstruction and visual synthesis.</p>
+          <div class="project-meta">
+            <div><span class="meta-label">Tech</span><div class="tag-list"><span class="tag">Python</span><span class="tag">Deep Learning</span><span class="tag">Computer Vision</span></div></div>
+          </div>
+          <div class="project-links"><a href="https://github.com/FanchonSora/thesis-project" target="_blank" rel="noopener"><i class="fab fa-github"></i> View Repository</a></div>
+        </article>
 
-        <div class="projects-grid">
-          <!-- Event-Management -->
-          <article class="project-card">
-            <div class="project-pill">
-              <span class="pill-type"><i class="fas fa-globe"></i> Web App</span>
-              <span class="pill-status">Side Project</span>
-            </div>
-            <h3 class="project-title">Event-Management</h3>
-            <p class="project-desc">
-              Event management platform that allows users to create, browse and keep track of upcoming events with a modern,
-              responsive UI built on TypeScript.
-            </p>
-            <div class="project-meta">
-              <div class="meta-group">
-                <span class="meta-label">Tech stack</span>
-                <div class="meta-tags">
-                  <span>TypeScript</span>
-                  <span>React / Next</span>
-                  <span>REST API</span>
-                </div>
-              </div>
-              <div class="meta-group">
-                <span class="meta-label">Role</span>
-                <span class="meta-value">Full‑stack developer</span>
-              </div>
-            </div>
-            <div class="project-links">
-              <a href="https://github.com/FanchonSora/Event-Management" target="_blank" class="link-primary">
-                <i class="fab fa-github"></i>
-                View on GitHub
-              </a>
-            </div>
-          </article>
+        <article class="project-card">
+          <div class="project-top">
+            <span class="project-type"><i class="fas fa-fill-drip"></i> Research</span>
+            <span class="project-status">Experiment</span>
+          </div>
+          <h3>Hole-Filling-Model</h3>
+          <p>Model-focused experiments for image hole-filling, testing architectures and loss functions for inpainting tasks.</p>
+          <div class="project-meta">
+            <div><span class="meta-label">Tech</span><div class="tag-list"><span class="tag">Python</span><span class="tag">PyTorch</span><span class="tag">Inpainting</span></div></div>
+          </div>
+          <div class="project-links"><a href="https://github.com/FanchonSora/Hole-Filling-Model" target="_blank" rel="noopener"><i class="fab fa-github"></i> View Repository</a></div>
+        </article>
 
-          <!-- V-Assistant-->
-          <article class="project-card">
-            <div class="project-pill">
-              <span class="pill-type"><i class="fas fa-globe"></i> Web App</span>
-              <span class="pill-status">Course Project</span>
-            </div>
-            <h3 class="project-title">V-Assistant</h3>
-            <p class="project-desc">
-              A virtual assistant application that can help users with their daily tasks and answer questions.
-            </p>
-            <div class="project-meta">
-              <div class="meta-group">
-                <span class="meta-label">Tech stack</span>
-                <div class="meta-tags">
-                  <span>Python</span>
-                  <span>Django</span>
-                  <span>ANTLR</span>
-                  <span>Speech Recognition</span>
-                </div>
-              </div>
-              <div class="meta-group">
-                <span class="meta-label">Role</span>
-                <span class="meta-value">Full‑stack developer</span>
-              </div>
-            </div>
-            <div class="project-links">
-              <a href="https://github.com/FanchonSora/V-Assistant" target="_blank" class="link-primary">
-                <i class="fab fa-github"></i>
-                View on GitHub
-              </a>
-            </div>
-          </article>
+        <article class="project-card">
+          <div class="project-top">
+            <span class="project-type"><i class="fas fa-images"></i> Research</span>
+            <span class="project-status">Experiment</span>
+          </div>
+          <h3>synthesis-model-thesis</h3>
+          <p>Companion thesis repository experimenting with generative models for realistic image synthesis from learned representations.</p>
+          <div class="project-meta">
+            <div><span class="meta-label">Tech</span><div class="tag-list"><span class="tag">Python</span><span class="tag">Generative Models</span><span class="tag">Deep Learning</span></div></div>
+          </div>
+          <div class="project-links"><a href="https://github.com/FanchonSora/synthesis-model-thesis" target="_blank" rel="noopener"><i class="fab fa-github"></i> View Repository</a></div>
+        </article>
 
-          <!-- DSA-Project -->
-          <article class="project-card">
-            <div class="project-pill">
-              <span class="pill-type"><i class="fas fa-code-branch"></i> Algorithms</span>
-              <span class="pill-status">University Project</span>
-            </div>
-            <h3 class="project-title">DSA-Project</h3>
-            <p class="project-desc">
-              Course project focusing on applying core data structures and algorithms to solve practical problems, with careful
-              analysis of time and space complexity for different strategies.
-            </p>
-            <div class="project-meta">
-              <div class="meta-group">
-                <span class="meta-label">Tech stack</span>
-                <div class="meta-tags">
-                  <span>Java</span>
-                  <span>Data Structures</span>
-                  <span>Algorithms</span>
-                </div>
-              </div>
-              <div class="meta-group">
-                <span class="meta-label">Focus</span>
-                <span class="meta-value">Performance &amp; optimization</span>
-              </div>
-            </div>
-            <div class="project-links">
-              <a href="https://github.com/FanchonSora/DSA-Project" target="_blank" class="link-primary">
-                <i class="fab fa-github"></i>
-                View on GitHub
-              </a>
-            </div>
-          </article>
+        <article class="project-card">
+          <div class="project-top">
+            <span class="project-type"><i class="fas fa-globe"></i> Web App</span>
+            <span class="project-status">Course Project</span>
+          </div>
+          <h3>V-Assistant</h3>
+          <p>A virtual assistant application that helps users with daily tasks and questions through speech recognition and parsing.</p>
+          <div class="project-meta">
+            <div><span class="meta-label">Tech</span><div class="tag-list"><span class="tag">Python</span><span class="tag">Django</span><span class="tag">ANTLR</span><span class="tag">Speech Recognition</span></div></div>
+          </div>
+          <div class="project-links"><a href="https://github.com/FanchonSora/V-Assistant" target="_blank" rel="noopener"><i class="fab fa-github"></i> View Repository</a></div>
+        </article>
 
-          <!-- AI-Project -->
-          <article class="project-card">
-            <div class="project-pill">
-              <span class="pill-type"><i class="fas fa-brain"></i> Machine Learning</span>
-              <span class="pill-status">Practice</span>
-            </div>
-            <h3 class="project-title">AI-Project</h3>
-            <p class="project-desc">
-              A basic model for classification cosmological objects. This project for learning the basics of machine learning and deep learning classification tasks.
-            </p>
-            <div class="project-meta">
-              <div class="meta-group">
-                <span class="meta-label">Tech stack</span>
-                <div class="meta-tags">
-                  <span>Python</span>
-                  <span>PyTorch / Sklearn</span>
-                  <span>Jupyter</span>
-                </div>
-              </div>
-              <div class="meta-group">
-                <span class="meta-label">Topics</span>
-                <span class="meta-value">Classification &amp; training loops</span>
-              </div>
-            </div>
-            <div class="project-links">
-              <a href="https://github.com/FanchonSora/AI-Project" target="_blank" class="link-primary">
-                <i class="fab fa-github"></i>
-                View on GitHub
-              </a>
-            </div>
-          </article>
+        <article class="project-card">
+          <div class="project-top">
+            <span class="project-type"><i class="fas fa-film"></i> Web App</span>
+            <span class="project-status">Self-learning</span>
+          </div>
+          <h3>netflix-clone</h3>
+          <p>Streaming web application inspired by Netflix and MangaDex, with TMDB-based search and personalized watch history.</p>
+          <div class="project-meta">
+            <div><span class="meta-label">Tech</span><div class="tag-list"><span class="tag">React</span><span class="tag">Node.js</span><span class="tag">MySQL</span><span class="tag">TailwindCSS</span></div></div>
+          </div>
+          <div class="project-links"><a href="https://github.com/FanchonSora/Netflix-Mangadex" target="_blank" rel="noopener"><i class="fab fa-github"></i> View Repository</a></div>
+        </article>
 
-          <!-- EMNIST-test -->
-          <article class="project-card">
-            <div class="project-pill">
-              <span class="pill-type"><i class="fas fa-pen-nib"></i> Computer Vision</span>
-              <span class="pill-status">Research</span>
-            </div>
-            <h3 class="project-title">EMNIST-test</h3>
-            <p class="project-desc">
-              Experiments on the EMNIST dataset for handwritten character recognition, testing different model variants and
-              augmentation strategies for better accuracy.
-            </p>
-            <div class="project-meta">
-              <div class="meta-group">
-                <span class="meta-label">Tech stack</span>
-                <div class="meta-tags">
-                  <span>Python</span>
-                  <span>PyTorch</span>
-                  <span>Computer Vision</span>
-                </div>
-              </div>
-              <div class="meta-group">
-                <span class="meta-label">Domain</span>
-                <span class="meta-value">Handwriting recognition</span>
-              </div>
-            </div>
-            <div class="project-links">
-              <a href="https://github.com/FanchonSora/EMNIST-test" target="_blank" class="link-primary">
-                <i class="fab fa-github"></i>
-                View on GitHub
-              </a>
-            </div>
-          </article>
+        <article class="project-card">
+          <div class="project-top">
+            <span class="project-type"><i class="fas fa-brain"></i> Machine Learning</span>
+            <span class="project-status">Practice</span>
+          </div>
+          <h3>AI-Project</h3>
+          <p>A classification model for cosmological objects, built to learn the fundamentals of machine learning and deep learning.</p>
+          <div class="project-meta">
+            <div><span class="meta-label">Tech</span><div class="tag-list"><span class="tag">Python</span><span class="tag">PyTorch</span><span class="tag">scikit-learn</span></div></div>
+          </div>
+          <div class="project-links"><a href="https://github.com/FanchonSora/AI-Project" target="_blank" rel="noopener"><i class="fab fa-github"></i> View Repository</a></div>
+        </article>
 
-          <!-- Faces-Emotions -->
-          <article class="project-card">
-            <div class="project-pill">
-              <span class="pill-type"><i class="fas fa-smile"></i> Desktop App</span>
-              <span class="pill-status">Experiment</span>
-            </div>
-            <h3 class="project-title">Faces-Emotions</h3>
-            <p class="project-desc">
-              Face emotion detection prototype combining classical computer vision with C# tooling to explore real‑time emotion
-              recognition to control player actions in a game.
-            </p>
-            <div class="project-meta">
-              <div class="meta-group">
-                <span class="meta-label">Tech stack</span>
-                <div class="meta-tags">
-                  <span>C#</span>
-                  <span>Computer Vision</span>
-                </div>
-              </div>
-              <div class="meta-group">
-                <span class="meta-label">Use case</span>
-                <span class="meta-value">Real‑time emotion analysis</span>
-              </div>
-            </div>
-            <div class="project-links">
-              <a href="https://github.com/FanchonSora/Faces-Emotions" target="_blank" class="link-primary">
-                <i class="fab fa-github"></i>
-                View on GitHub
-              </a>
-            </div>
-          </article>
+        <article class="project-card">
+          <div class="project-top">
+            <span class="project-type"><i class="fas fa-pen-nib"></i> Computer Vision</span>
+            <span class="project-status">Research</span>
+          </div>
+          <h3>EMNIST-test</h3>
+          <p>Handwritten character recognition experiments on the EMNIST dataset, testing model variants and augmentation strategies.</p>
+          <div class="project-meta">
+            <div><span class="meta-label">Tech</span><div class="tag-list"><span class="tag">Python</span><span class="tag">PyTorch</span><span class="tag">Computer Vision</span></div></div>
+          </div>
+          <div class="project-links"><a href="https://github.com/FanchonSora/EMNIST-test" target="_blank" rel="noopener"><i class="fab fa-github"></i> View Repository</a></div>
+        </article>
 
-          <!-- thesis-project -->
-          <article class="project-card">
-            <div class="project-pill">
-              <span class="pill-type"><i class="fas fa-layer-group"></i> Research</span>
-              <span class="pill-status">Thesis Work</span>
-            </div>
-            <h3 class="project-title">thesis-project</h3>
-            <p class="project-desc">
-              Core repository for my thesis, exploring deep learning approaches for image reconstruction and visual synthesis.
-            </p>
-            <div class="project-meta">
-              <div class="meta-group">
-                <span class="meta-label">Tech stack</span>
-                <div class="meta-tags">
-                  <span>Python</span>
-                  <span>Deep Learning</span>
-                  <span>Computer Vision</span>
-                </div>
-              </div>
-              <div class="meta-group">
-                <span class="meta-label">Focus</span>
-                <span class="meta-value">Image inpainting &amp; synthesis</span>
-              </div>
-            </div>
-            <div class="project-links">
-              <a href="https://github.com/FanchonSora/thesis-project" target="_blank" class="link-primary">
-                <i class="fab fa-github"></i>
-                View on GitHub
-              </a>
-            </div>
-          </article>
+        <article class="project-card">
+          <div class="project-top">
+            <span class="project-type"><i class="fas fa-smile"></i> Desktop App</span>
+            <span class="project-status">Experiment</span>
+          </div>
+          <h3>Faces-Emotions</h3>
+          <p>Face emotion detection prototype combining computer vision with C# tooling to explore real-time emotion recognition for game control.</p>
+          <div class="project-meta">
+            <div><span class="meta-label">Tech</span><div class="tag-list"><span class="tag">C#</span><span class="tag">Computer Vision</span></div></div>
+          </div>
+          <div class="project-links"><a href="https://github.com/FanchonSora/Faces-Emotions" target="_blank" rel="noopener"><i class="fab fa-github"></i> View Repository</a></div>
+        </article>
 
-          <!-- Hole-Filling-Model -->
-          <article class="project-card">
-            <div class="project-pill">
-              <span class="pill-type"><i class="fas fa-fill-drip"></i> Research</span>
-              <span class="pill-status">Experiment</span>
-            </div>
-            <h3 class="project-title">Hole-Filling-Model</h3>
-            <p class="project-desc">
-              Model‑focused repository for testing different architectures and loss functions for image hole‑filling tasks.
-            </p>
-            <div class="project-meta">
-              <div class="meta-group">
-                <span class="meta-label">Tech stack</span>
-                <div class="meta-tags">
-                  <span>Python</span>
-                  <span>PyTorch</span>
-                  <span>Image Inpainting</span>
-                </div>
-              </div>
-              <div class="meta-group">
-                <span class="meta-label">Focus</span>
-                <span class="meta-value">Model architecture &amp; training</span>
-              </div>
-            </div>
-            <div class="project-links">
-              <a href="https://github.com/FanchonSora/Hole-Filling-Model" target="_blank" class="link-primary">
-                <i class="fab fa-github"></i>
-                View on GitHub
-              </a>
-            </div>
-          </article>
+        <article class="project-card">
+          <div class="project-top">
+            <span class="project-type"><i class="fas fa-water"></i> AI Hackathon</span>
+            <span class="project-status">Third Prize</span>
+          </div>
+          <h3>flood-prediction-chatbot</h3>
+          <p>Chatbot identifying flooded routes from user queries and highlighting risk points on a map interface for Ho Chi Minh City.</p>
+          <div class="project-meta">
+            <div><span class="meta-label">Tech</span><div class="tag-list"><span class="tag">Python</span><span class="tag">ML</span><span class="tag">Chatbot</span></div></div>
+          </div>
+          <div class="project-links"><a href="https://github.com/FanchonSora/flood-prediction-chatbot" target="_blank" rel="noopener"><i class="fab fa-github"></i> View Repository</a></div>
+        </article>
 
-          <!-- synthesis-model-thesis -->
-          <article class="project-card">
-            <div class="project-pill">
-              <span class="pill-type"><i class="fas fa-images"></i> Research</span>
-              <span class="pill-status">Experiment</span>
-            </div>
-            <h3 class="project-title">synthesis-model-thesis</h3>
-            <p class="project-desc">
-              Companion repository for my thesis, experimenting with generative models for realistic image synthesis from learned
-              representations.
-            </p>
-            <div class="project-meta">
-              <div class="meta-group">
-                <span class="meta-label">Tech stack</span>
-                <div class="meta-tags">
-                  <span>Python</span>
-                  <span>Generative Models</span>
-                  <span>Deep Learning</span>
-                </div>
-              </div>
-              <div class="meta-group">
-                <span class="meta-label">Focus</span>
-                <span class="meta-value">Image synthesis</span>
-              </div>
-            </div>
-            <div class="project-links">
-              <a href="https://github.com/FanchonSora/synthesis-model-thesis" target="_blank" class="link-primary">
-                <i class="fab fa-github"></i>
-                View on GitHub
-              </a>
-            </div>
-          </article>
+        <article class="project-card">
+          <div class="project-top">
+            <span class="project-type"><i class="fas fa-gamepad"></i> Application</span>
+            <span class="project-status">Team Project</span>
+          </div>
+          <h3>Game-Management-System</h3>
+          <p>Game marketplace system for managing users, profiles, and game libraries, with a focus on database design and web UI.</p>
+          <div class="project-meta">
+            <div><span class="meta-label">Tech</span><div class="tag-list"><span class="tag">Java</span><span class="tag">SQL</span><span class="tag">Web</span></div></div>
+          </div>
+          <div class="project-links"><a href="https://github.com/FanchonSora/Game-Management-System" target="_blank" rel="noopener"><i class="fab fa-github"></i> View Repository</a></div>
+        </article>
 
-          <!-- Game-Management-System -->
-          <article class="project-card">
-            <div class="project-pill">
-              <span class="pill-type"><i class="fas fa-gamepad"></i> Application</span>
-              <span class="pill-status">Team Project</span>
-            </div>
-            <h3 class="project-title">Game-Management-System</h3>
-            <p class="project-desc">
-              System to manage games, codes and user profiles with features like friend lists and basic marketplace flows.
-            </p>
-            <div class="project-meta">
-              <div class="meta-group">
-                <span class="meta-label">Tech stack</span>
-                <div class="meta-tags">
-                  <span>Java</span>
-                  <span>SQL</span>
-                  <span>OOP</span>
-                </div>
-              </div>
-              <div class="meta-group">
-                <span class="meta-label">Focus</span>
-                <span class="meta-value">Frontend design</span>
-              </div>
-            </div>
-            <div class="project-links">
-              <a href="https://github.com/FanchonSora/Game-Management-System" target="_blank" class="link-primary">
-                <i class="fab fa-github"></i>
-                View on GitHub
-              </a>
-            </div>
-          </article>
+        <article class="project-card">
+          <div class="project-top">
+            <span class="project-type"><i class="fas fa-code-branch"></i> Algorithms</span>
+            <span class="project-status">University</span>
+          </div>
+          <h3>DSA-Project</h3>
+          <p>Course project applying core data structures and algorithms to solve practical problems with attention to performance.</p>
+          <div class="project-meta">
+            <div><span class="meta-label">Tech</span><div class="tag-list"><span class="tag">Java</span><span class="tag">Data Structures</span><span class="tag">Algorithms</span></div></div>
+          </div>
+          <div class="project-links"><a href="https://github.com/FanchonSora/DSA-Project" target="_blank" rel="noopener"><i class="fab fa-github"></i> View Repository</a></div>
+        </article>
 
-          <!-- Finantasy -->
-          <article class="project-card">
-            <div class="project-pill">
-              <span class="pill-type"><i class="fas fa-dragon"></i> Game</span>
-              <span class="pill-status">Personal</span>
-            </div>
-            <h3 class="project-title">Finantasy</h3>
-            <p class="project-desc">
-              Strategy game built in Java with quests and combat, used to practice object‑oriented design for complex game logic.
-            </p>
-            <div class="project-meta">
-              <div class="meta-group">
-                <span class="meta-label">Tech stack</span>
-                <div class="meta-tags">
-                  <span>Java</span>
-                  <span>OOP</span>
-                  <span>Game Logic</span>
-                </div>
-              </div>
-              <div class="meta-group">
-                <span class="meta-label">Focus</span>
-                <span class="meta-value">Gameplay &amp; architecture</span>
-              </div>
-            </div>
-            <div class="project-links">
-              <a href="https://github.com/FanchonSora/Finantasy" target="_blank" class="link-primary">
-                <i class="fab fa-github"></i>
-                View on GitHub
-              </a>
-            </div>
-          </article>
-
-          <!-- netflix-clone -->
-          <article class="project-card">
-            <div class="project-pill">
-              <span class="pill-type"><i class="fas fa-film"></i> Web App</span>
-              <span class="pill-status">Self‑learning</span>
-            </div>
-            <h3 class="project-title">netflix-clone</h3>
-            <p class="project-desc">
-              Web application inspired by Netflix and MangaDex with streaming, TMDB‑based search and personalized watch history.
-            </p>
-            <div class="project-meta">
-              <div class="meta-group">
-                <span class="meta-label">Tech stack</span>
-                <div class="meta-tags">
-                  <span>MERN</span>
-                  <span>Microservices</span>
-                  <span>TailwindCSS</span>
-                </div>
-              </div>
-              <div class="meta-group">
-                <span class="meta-label">Focus</span>
-                <span class="meta-value">Full‑stack architecture</span>
-              </div>
-            </div>
-            <div class="project-links">
-              <a href="https://github.com/FanchonSora/Netflix-Mangadex" target="_blank" class="link-primary">
-                <i class="fab fa-github"></i>
-                View on GitHub
-              </a>
-            </div>
-          </article>
-
-          <!-- flood-prediction-chatbot  -->
-          <article class="project-card">
-            <div class="project-pill">
-              <span class="pill-type"><i class="fas fa-magic"></i> AI Hackathon</span>
-              <span class="pill-status">Experiment</span>
-            </div>
-            <h3 class="project-title">flood-prediction-chatbot</h3>
-            <p class="project-desc">
-              The chatbot can identify flooded routes based on user queries. It highlights these points directly on a map interface.
-            </p>
-            <div class="project-meta">
-              <div class="meta-group">
-                <span class="meta-label">Tech stack</span>
-                <div class="meta-tags">
-                  <span>Python</span>
-                  <span>ML</span>
-                </div>
-              </div>
-              <div class="meta-group">
-                <span class="meta-label">Focus</span>
-                <span class="meta-value">AI‑driven chatbot</span>
-              </div>
-            </div>
-            <div class="project-links">
-              <a href="https://github.com/FanchonSora/flood-prediction-chatbot" target="_blank" class="link-primary">
-                <i class="fab fa-github"></i>
-                View on GitHub
-              </a>
-            </div>
-          </article>
-
-          <!-- DIP-Lab -->
-          <article class="project-card">
-            <div class="project-pill">
-              <span class="pill-type"><i class="fas fa-microscope"></i> Lab</span>
-              <span class="pill-status">Coursework</span>
-            </div>
-            <h3 class="project-title">DIP-Lab</h3>
-            <p class="project-desc">
-              Digital Image Processing lab repository with different filters, transformations and experiments on visual data.
-            </p>
-            <div class="project-meta">
-              <div class="meta-group">
-                <span class="meta-label">Tech stack</span>
-                <div class="meta-tags">
-                  <span>Python</span>
-                  <span>OpenCV</span>
-                  <span>Image Processing</span>
-                </div>
-              </div>
-              <div class="meta-group">
-                <span class="meta-label">Focus</span>
-                <span class="meta-value">Learning DIP concepts</span>
-              </div>
-            </div>
-            <div class="project-links">
-              <a href="https://github.com/FanchonSora/DIP-Lab" target="_blank" class="link-primary">
-                <i class="fab fa-github"></i>
-                View on GitHub
-              </a>
-            </div>
-          </article>
-        </div>
+        <article class="project-card">
+          <div class="project-top">
+            <span class="project-type"><i class="fas fa-microscope"></i> Lab</span>
+            <span class="project-status">Coursework</span>
+          </div>
+          <h3>DIP-Lab</h3>
+          <p>Digital Image Processing lab repository with filters, transformations, and experiments on visual data.</p>
+          <div class="project-meta">
+            <div><span class="meta-label">Tech</span><div class="tag-list"><span class="tag">Python</span><span class="tag">OpenCV</span><span class="tag">Image Processing</span></div></div>
+          </div>
+          <div class="project-links"><a href="https://github.com/FanchonSora/DIP-Lab" target="_blank" rel="noopener"><i class="fab fa-github"></i> View Repository</a></div>
+        </article>
       </div>
-    </section>
+    </div>
   </main>
 
-  <footer>
+  <footer class="site-footer">
     <div class="container">
-      <div class="footer-content">
-        <div class="footer-section">
-          <h3>About</h3>
-          <p>Machine Learning &amp; Software Engineer who enjoys building practical systems, visual tools and playful experiments.</p>
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="brand"><span class="brand-mark"><span>KN</span></span><span>Khánh Ngân</span></a>
+          <p>Fresh Graduate in Computer Science, building at the intersection of AI, computer vision, and software engineering.</p>
         </div>
-        <div class="footer-section">
-          <h3>Connect</h3>
+        <div>
+          <p class="footer-title">Navigate</p>
+          <div class="footer-links">
+            <a href="about.html">About</a>
+            <a href="portfolio.html">Portfolio</a>
+            <a href="contact.html">Contact</a>
+          </div>
+        </div>
+        <div>
+          <p class="footer-title">Connect</p>
           <div class="social-links">
-            <a href="https://github.com/FanchonSora" target="_blank"><i class="fab fa-github"></i></a>
-            <a href="https://www.linkedin.com/in/fanchonsora/" target="_blank"><i class="fab fa-linkedin"></i></a>
-            <a href="mailto:khanhngan1491@gmail.com"><i class="fas fa-envelope"></i></a>
+            <a href="https://github.com/FanchonSora" target="_blank" rel="noopener" aria-label="GitHub"><i class="fab fa-github"></i></a>
+            <a href="https://www.linkedin.com/in/fanchonsora/" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+            <a href="https://scholar.google.com/citations?user=MrlnSkwAAAAJ&amp;hl=vi" target="_blank" rel="noopener" aria-label="Google Scholar"><i class="fas fa-graduation-cap"></i></a>
+            <a href="https://orcid.org/0009-0005-4912-042X" target="_blank" rel="noopener" aria-label="ORCID"><i class="fab fa-orcid"></i></a>
           </div>
         </div>
       </div>
-      <div class="copyright">
-        <p>&copy; 2025 Nguyễn Đình Khánh Ngân. All rights reserved.</p>
+      <div class="footer-bottom">
+        <p>&copy; <span data-current-year>2026</span> Nguyễn Đình Khánh Ngân. All rights reserved.</p>
+        <p>Crafted with care.</p>
       </div>
     </div>
   </footer>
 
-  <script>
-    // Mobile menu toggle
-    const menuToggle = document.getElementById('menuToggle');
-    const navMenu = document.getElementById('navMenu');
-
-    menuToggle.addEventListener('click', () => {
-      navMenu.classList.toggle('active');
-      menuToggle.innerHTML = navMenu.classList.contains('active')
-        ? '<i class="fas fa-times"></i>'
-        : '<i class="fas fa-bars"></i>';
-    });
-
-    // Close menu when clicking on a nav link (mobile)
-    const navLinks = document.querySelectorAll('nav ul li a');
-    navLinks.forEach(link => {
-      link.addEventListener('click', () => {
-        if (window.innerWidth <= 768) {
-          navMenu.classList.remove('active');
-          menuToggle.innerHTML = '<i class="fas fa-bars"></i>';
-        }
-      });
-    });
-  </script>
+  <script src="./assets/js/main.js"></script>
 </body>
 </html>
